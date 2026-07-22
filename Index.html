@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html land="em">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width", initial-scale=1.0" />
+    <title>Kulajolu David - Frontend Developer</title>
+    <meta name="description" content="Portfolio of David Kulajolu - Frontend Developer." />
+    <link rel="Preconnect" href="https://fonts.googleapis.com" />
+    <link rel="Preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=instrument+serif:ital@0;1&family=jetbrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Cursor spotlight -->
+     <div class="cursor-glow" id="cursorglow" aria-hidden="true"></div>
+
+    <!-- Nav -->
+     <header class="nav">
+        <div class="nav-inner">
+            <a href="#top" class="logo">AR<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#work">work</a>
+                <a href="#about">about</a>
+                <a href="#playground">playground</a>
+                <a href="#contact">contact</a>
+            </nav>
+            <div class="nav-time">
+                <span class="dot"></span>
+                <span>Nigeria . <span id="clock">--:--</span>
+</span>                
+            </div>
+        </div>
+     </header>
+     
+     <!-- Hero -->
+     <section class="Hero" id="top">
+        <div class="container">
+            <p class="eyebrow reveal">Portfolio . Vol. 07 . MMXXVI</p>
+            <h1 class="hero-title reveal">Interactive<br />
+            <span class="italic gradient">Experience</span><br />crafeted slowly.
+        </h1>
+        <div class="hero-foot reveal">
+            <p> I'm David - a frontend developer working with founders, studios and cultural institutions to build interfaces that feels like objects. 
+                Warm, deliberate, and a little strange. I like to think of my work as a brigde 
+                betweeen the digital and physical world, and i strive to create experiences that 
+                are not only functional but also delightful.
+            </p>
+            <div class="cta">
+                <a href="#work" class="btn btn-primary">see selected work</a>
+                <a href="#contact" class="btn btn-ghost">say hello</a>
+            </div>
+          </div>
+        </div>
+     </section>
+     
+     <!-- Marquee -->
+     <div class="marquee"></div>
+        <div class="marquee track">
+            <span>Available for selected projects - Spring 2026<em>*</em> Brand systems <em>*</em>Interactive sites<em>*</em>Product design <em>*</em></span>
+        </div>
+    </div>
+    
+    <!-- Work -->
+    <section id="work" class="section reveal">
+        <div class="container">
+            <div class="section-head">
+                <h2>Selected work</h2>
+                <span class="mono muted">4 projects . 2024-2026</span>
+            </div>
+            <div class="projects" id="projects"></div>
+        </div>
+    </section>
+    
+    <!-- About -->
+    <section id="about" class="section about reveal">
+        <div class="container about grid">
+            <div>
+                <p class="mono muted eyebrow">About</p>
+                <div class="portrait">
+                    <div class="portrait-inner">
+                        <p class="name">David Kulajolu</p>
+                        <p class="est. 2018">Est. 2007</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+        <p class="about-quote">
+          I believe the best software feels like a well-made <em>object</em> — honest about its materials, patient with its user, and quietly generous with detail.
+        </p>
+        <div class="skills">
+          <div>
+            <p class="mono muted eyebrow">Design</p>
+            <ul><li>Brand Identity</li><li>Interaction Design</li><li>Design Systems</li><li>Motion</li></ul>
+          </div>
+          <div>
+            <p class="mono muted eyebrow">Engineering</p>
+            <ul><li>HTML / CSS / JS</li><li>WebGL & Canvas</li><li>Node / Edge</li><li>Accessibility</li></ul>
+          </div>
+          <div>
+            <p class="mono muted eyebrow">Practice</p>
+            <ul><li>Workshops</li><li>Art Direction</li><li>Prototyping</li><li>Editorial</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Playground -->
+  <section id="playground" class="section reveal">
+    <div class="container">
+      <div class="section-head">
+        <h2>Playground</h2>
+        <span class="mono muted">Move your cursor</span>
+      </div>
+      <div class="playground" id="playground"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact reveal">
+    <div class="container center">
+      <p class="mono muted eyebrow">Contact</p>
+      <h2 class="contact-title">Let's make<br /><span class="italic gradient">something rare.</span></h2>
+      <a href="mailto:hello@alexrivera.studio" class="email">hello@alexrivera.studio</a>
+      <div class="socials">
+        <a href="#">Instagram →</a>
+        <a href="#">Are.na →</a>
+        <a href="#">Read.cv →</a>
+        <a href="#">GitHub →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© MMXXVI Alex Rivera Studio</span>
+      <span>Handcrafted in Lisbon · No cookies, no trackers.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
